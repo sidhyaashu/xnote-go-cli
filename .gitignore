@@ -1,0 +1,67 @@
+# --------------------
+# Go build artifacts
+# --------------------
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+xnote
+# Go workspace & cache
+/go.work
+/go.work.sum
+/vendor/
+
+# Go build directories
+/bin/
+/dist/
+/build/
+
+# --------------------
+# Editor / OS files
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Logs & runtime
+# --------------------
+*.log
+
+# --------------------
+# Xnote local data
+# --------------------
+.xnote/
+notes/
+data/
+
+# --------------------
+# Temporary files
+# --------------------
+tmp/
+temp/
+*.tmp
+
+# --------------------
+# Environment files
+# --------------------
+.env
+.env.local
+
+# --------------------
+# Bubble Tea / TUI
+# --------------------
+*.tty
+*.screen
+
+# --------------------
+# Coverage & profiling
+# --------------------
+coverage.out
+*.prof
