@@ -67,9 +67,10 @@ Ctrl+n New • Ctrl+l List • Ctrl+s Save • Esc Back • Ctrl+q Quit
 ### Clone & Run
 
 ```bash
-git clone https://github.com/yourusername/xnote.git
-cd xnote
+git clone https://github.com/sidhyaasu/xnote-go-cli.git
+cd xnote-go-cli
 go run main.go
+or make run
 ```
 
 ### Build Binary
